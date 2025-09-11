@@ -1,4 +1,4 @@
-package com.da
+package com.CFFDeliveryAgent
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

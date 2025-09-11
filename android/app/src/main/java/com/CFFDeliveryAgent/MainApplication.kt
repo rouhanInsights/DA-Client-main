@@ -1,4 +1,4 @@
-package com.da
+package com.CFFDeliveryAgent
 
 import android.app.Application
 import com.facebook.react.PackageList
