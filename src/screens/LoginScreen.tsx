@@ -28,6 +28,8 @@ export default function LoginScreen() {
   const isDark = colorScheme === 'dark';
 
   const handleLogin = async () => {
+    console.log("📌 API_BASE_URL =", API_BASE_URL);
+    console.log("🔗 Hitting URL:", `${API_BASE_URL}/api/auth/login`);
     if (!email || !password) {
       return Alert.alert('Validation Error', 'Please enter email and password.');
     }
@@ -38,6 +40,7 @@ export default function LoginScreen() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email, password }),
       });
+      
 
       const data = await response.json();
       console.log('Login response:', data);
@@ -50,7 +53,7 @@ export default function LoginScreen() {
         Alert.alert('Login Failed', data.error || 'Invalid credentials');
       }
     } catch (err: any) {
-      console.error('Login Error:', err.message);
+      console.error('Login Error:', err);
       Alert.alert('Error', 'Network or server error');
     }
   };
