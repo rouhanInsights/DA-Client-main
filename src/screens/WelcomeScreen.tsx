@@ -25,7 +25,7 @@ export default function WelcomeScreen() {
       />
 
       <Text style={styles.title}>Welcome!</Text>
-      <Text style={styles.brand}>Calcutta Fresh Food</Text>
+      <Text style={styles.brand}>CFF Delivery Partner</Text>
 
       <Image
         source={require('../assets/delivery.png')}
@@ -33,8 +33,6 @@ export default function WelcomeScreen() {
         resizeMode="contain"
         accessibilityIgnoresInvertColors
       />
-
-      <Text style={styles.subtitle}>Delivery Agent App</Text>
 
       <View style={styles.ctaWrap}>
         <Button
